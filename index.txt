@@ -1,0 +1,4 @@
+hello|application|1.0.0|Hello from Aether bytecode (bytecode app)|hello.axp|089ab69b27b34035314e26efb07b8800edfdebdcea44c8f60dd1988a1edcc4e0
+fib|application|1.0.0|Fibonacci numbers via AetherRT bytecode|fib.axp|71cf62f1fdb695ec989ac365f1044476e04c3d5613a0b53cf059e664cb48906d
+native-hello|application|1.0.0|Native ELF application with AGP window|native-hello.axp|d03f6c9afa452e0b26033f5a4117eca8d2bb11864b532cd22caa247fee0a6263
+aether-welcome|software|1.0.0|Aether Linux welcome command-line tool|aether-welcome.asp|4a5dec0687116e99e970237436c5258f1263b69a7274ca768e13f4849b644d1b
